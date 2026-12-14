@@ -51,14 +51,14 @@ export default function Home() {
               >
                 {hero.headline}
               </h1>
-              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-400">
+              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-300">
                 {hero.subhead}
               </p>
               <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
                 <a href="#signup" className="btn-primary">
                   {hero.cta}
                 </a>
-                <p className="text-sm text-zinc-500">{hero.note}</p>
+                <p className="text-sm text-zinc-400">{hero.note}</p>
               </div>
             </Reveal>
           </div>
