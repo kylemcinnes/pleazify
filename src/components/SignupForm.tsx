@@ -14,7 +14,7 @@ export function SignupForm() {
     const form = event.currentTarget;
     const endpoint = process.env.NEXT_PUBLIC_FORM_ENDPOINT;
 
-    if (!endpoint || endpoint.includes("your-form-id")) {
+    if (!endpoint) {
       setStatus("missing");
       setMessage(signup.missingEndpoint);
       return;

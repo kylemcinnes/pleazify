@@ -17,15 +17,13 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ### Formspree env var
 
-1. Create a form at [formspree.io](https://formspree.io).
-2. Copy the endpoint (e.g. `https://formspree.io/f/xxxxxxxx`).
-3. Put it in `.env.local`:
+The beta waitlist posts to Formspree. The project default is already set:
 
 ```bash
-NEXT_PUBLIC_FORM_ENDPOINT=https://formspree.io/f/xxxxxxxx
+NEXT_PUBLIC_FORM_ENDPOINT=https://formspree.io/f/mdezgwgo
 ```
 
-`.env.local` is gitignored. Commit only `.env.example` (placeholder). Never commit real secrets.
+Copy `.env.example` to `.env.local` for local overrides. On Vercel, set the same variable (or rely on the default in `next.config.ts`). Never commit private API keys — this Formspree form URL is a public client endpoint.
 
 ### Scripts
 
