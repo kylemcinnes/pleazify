@@ -2,7 +2,7 @@ export const site = {
   name: "Pleazify",
   url: "https://pleazify.com",
   email: "hello@pleazify.com",
-  tagline: "Your business's AI assistant. Set up for you. Available everywhere.",
+  tagline: "Don't hire. Deploy superintelligence.",
   description:
     "Pleazify is a done-for-you AI assistant for small businesses. We set it up, train it on your business, and you message it on WhatsApp, text, Slack, or email.",
   locale: "en_CA",
@@ -22,7 +22,7 @@ export const nav = {
 };
 
 export const hero = {
-  headline: "Your business's AI assistant. Set up for you. Available everywhere.",
+  headline: "Don't hire. Deploy superintelligence.",
   subhead:
     "Pleazify is a done-for-you AI assistant for small businesses. We set it up, train it on your business so it's ready on day one, and you just message it on WhatsApp, text, Slack or email — like you would a great assistant.",
   cta: "Get notified at Beta launch",
